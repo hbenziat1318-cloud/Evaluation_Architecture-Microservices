@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Tp-Evaluation.iml" filepath="$PROJECT_DIR$/.idea/Tp-Evaluation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gestetatcivile/gest_etat_civile.iml" filepath="$PROJECT_DIR$/gestetatcivile/gest_etat_civile.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gestetatcivile/src/gest_etat_civile2.iml" filepath="$PROJECT_DIR$/gestetatcivile/src/gest_etat_civile2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gestprojet/gest_projet.iml" filepath="$PROJECT_DIR$/gestprojet/gest_projet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/gestionstock/gestion_stock.iml" filepath="$PROJECT_DIR$/gestionstock/gestion_stock.iml" />
+    </modules>
+  </component>
+</project>
